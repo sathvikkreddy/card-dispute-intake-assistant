@@ -1,0 +1,6 @@
+[
+  {"id": "TXN10001", "customer_id": "CUST001", "merchant": "Metro Market", "amount": "1250.00", "currency": "INR", "date": "2026-11-20"},
+  {"id": "TXN10002", "customer_id": "CUST001", "merchant": "Cafe Cedar", "amount": "450.00", "currency": "INR", "date": "2026-11-21"},
+  {"id": "TXN10003", "customer_id": "CUST001", "merchant": "Cafe Cedar", "amount": "450.00", "currency": "INR", "date": "2026-11-23"},
+  {"id": "TXN20001", "customer_id": "CUST002", "merchant": "Harbor Books", "amount": "950.00", "currency": "INR", "date": "2026-11-22"}
+]

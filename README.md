@@ -45,10 +45,13 @@ Each member builds one complete dispute conversation, from the first message to 
 
 ### M1 · Unauthorized charge
 
-- [ ] Seed synthetic charges for two customers. Support lookup by ID or by merchant and amount within the current customer’s records.
-- [ ] Handle “I don’t recognize this charge,” clarify ambiguous matches, collect a description, and display the selected charge for confirmation.
-- [ ] **S1** — Start with “I don’t recognize TXN10001.” Confirm a valid charge and retrieve the resulting pending case by reference.
-- [ ] **E1** — Try an unknown ID and another customer’s ID. Verify a retry prompt, no disclosure of another customer’s details, and zero cases created.
+- [x] Seed synthetic charges for two customers. Support lookup by ID or by merchant and amount within the current customer’s records.
+- [x] Handle “I don’t recognize this charge,” clarify ambiguous matches, collect a description, and display the selected charge for confirmation.
+- [x] **S1** — Start with “I don’t recognize TXN10001.” Confirm a valid charge and retrieve the resulting pending case by reference.
+- [x] **E1** — Try an unknown ID and another customer’s ID. Verify a retry prompt, no disclosure of another customer’s details, and zero cases created.
+- [x] Record [transcripts](flows/unauthorized/evidence/transcript.md), [expected and actual test results](flows/unauthorized/evidence/test-results.md), and the [individual handoff](flows/unauthorized/evidence/handoff.md).
+- [ ] Run the demo and tests in BITS Prayogshala and capture the run.
+- [ ] Open the feature PR with the evidence path and tested commit.
 
 ### M2 · Duplicate charge
 
