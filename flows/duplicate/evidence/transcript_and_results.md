@@ -49,3 +49,7 @@ python -m streamlit run app.py
 
 ## Known Limitation
 Candidate matching currently uses deterministic token, accent-normalized keyword, amount, and ISO date matching rather than dense semantic embeddings; therefore, indirect merchant paraphrases (e.g., "morning espresso spot" without mentioning "café" or the merchant name) fall back to displaying the customer's full posted transaction list for manual ID selection.
+
+## Attached Screenshots (`flows/duplicate/evidence/`)
+- Prayogshala GPU Lab unit test execution (`Ran 5 tests ... OK`) and Streamlit server startup
+- Prayogshala interactive Scenario S2 & E2 execution output and saved `CASE-DUPLICATE-0001` record
