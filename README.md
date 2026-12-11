@@ -37,7 +37,7 @@ Each member builds one complete dispute conversation, from the first message to 
 | Member | Name / registration | Feature and owned folder | Suggested branch |
 |---|---|---|---|
 | M1 | Sathvik / 2025AA05679 | Unauthorized charge · `flows/unauthorized/` | `feature/unauthorized` |
-| M2 | TBD | Duplicate charge · `flows/duplicate/` | `feature/duplicate` |
+| M2 | Mandeep Kumar / 2024AA05854 | Duplicate charge · `flows/duplicate/` | `feature/duplicate` |
 | M3 | Vishal Kadiwala / 2025AA05392 | Incorrect amount · `flows/amount/` | `feature/amount` |
 | M4 | TBD | Missing refund or delivery · `flows/fulfillment/` | `feature/fulfillment` |
 
@@ -55,10 +55,10 @@ Each member builds one complete dispute conversation, from the first message to 
 
 ### M2 · Duplicate charge
 
-- [ ] Seed a plausible duplicate pair and a third similar charge. Match candidates using merchant, amount, and date.
-- [ ] Ask which two charges represent the same purchase. Retain the first selection while clarifying the second. Capture which charge the customer disputes.
-- [ ] **S2** — Start with “The café charged me twice.” Select two distinct records and verify that the saved case identifies both and their roles.
-- [ ] **E2** — Select the same charge twice. Ask for a different second charge and confirm that no case was saved.
+- [x] Seed a plausible duplicate pair and a third similar charge. Match candidates using merchant, amount, and date.
+- [x] Ask which two charges represent the same purchase. Retain the first selection while clarifying the second. Capture which charge the customer disputes.
+- [x] **S2** — Start with “The café charged me twice.” Select two distinct records and verify that the saved case identifies both and their roles.
+- [x] **E2** — Select the same charge twice. Ask for a different second charge and confirm that no case was saved.
 
 ### M3 · Incorrect amount
 
