@@ -38,7 +38,7 @@ Each member builds one complete dispute conversation, from the first message to 
 |---|---|---|---|
 | M1 | Sathvik / 2025AA05679 | Unauthorized charge · `flows/unauthorized/` | `feature/unauthorized` |
 | M2 | TBD | Duplicate charge · `flows/duplicate/` | `feature/duplicate` |
-| M3 | TBD | Incorrect amount · `flows/amount/` | `feature/amount` |
+| M3 | Vishal Kadiwala / 2025AA05392 | Incorrect amount · `flows/amount/` | `feature/amount` |
 | M4 | TBD | Missing refund or delivery · `flows/fulfillment/` | `feature/fulfillment` |
 
 **Start on your own branch from `main`.** Work inside your assigned folder, including its synthetic transactions, tests, and evidence. Use Python 3.11+ and Streamlit for a chat-style web interface. Manage Streamlit in the root `pyproject.toml` and export the resolved dependencies to `requirements.txt` for the pip workflow. Each feature implements its own dialogue rules and small local case store, and its `demo.py` provides a standalone Streamlit demo. This modest duplication lets each member deliver real working code without waiting for a shared database or API.
@@ -62,10 +62,11 @@ Each member builds one complete dispute conversation, from the first message to 
 
 ### M3 · Incorrect amount
 
-- [ ] Seed posted charges and collect the amount the customer agreed to pay. Keep the posted amount and claimed amount in separate fields.
-- [ ] Use decimal currency arithmetic. Reject invalid amounts, calculate the difference, and regenerate the draft after a correction.
-- [ ] **S3** — Start with “I agreed to ₹1,500 but was charged ₹1,800.” Verify the selected transaction and ₹300 discrepancy.
-- [ ] **S4** — At draft review say “Actually, I agreed to ₹1,600.” Preserve the transaction, show the revised ₹200 discrepancy, and require fresh confirmation before saving.
+- [x] Seed posted charges and collect the amount the customer agreed to pay. Keep the posted amount and claimed amount in separate fields.
+- [x] Use decimal currency arithmetic. Reject invalid amounts, calculate the difference, and regenerate the draft after a correction.
+- [x] **S3** — Start with “I agreed to ₹1,500 but was charged ₹1,800.” Verify the selected transaction and ₹300 discrepancy.
+- [x] **S4** — At draft review say “Actually, I agreed to ₹1,600.” Preserve the transaction, show the revised ₹200 discrepancy, and require fresh confirmation before saving.
+- [x] Record [transcripts](flows/amount/evidence/transcript.md), [expected and actual test results](flows/amount/evidence/test-results.md), and the [individual handoff](flows/amount/evidence/handoff.md).
 
 ### M4 · Missing refund or delivery
 

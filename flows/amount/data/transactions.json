@@ -1,0 +1,26 @@
+[
+  {
+    "id": "TXN30001",
+    "customer_id": "CUST001",
+    "merchant": "TechMart",
+    "amount": "1800.00",
+    "currency": "INR",
+    "date": "2026-11-22"
+  },
+  {
+    "id": "TXN30002",
+    "customer_id": "CUST001",
+    "merchant": "Cafe Cedar",
+    "amount": "450.00",
+    "currency": "INR",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "TXN30003",
+    "customer_id": "CUST002",
+    "merchant": "Harbor Books",
+    "amount": "2200.00",
+    "currency": "INR",
+    "date": "2026-11-21"
+  }
+]
