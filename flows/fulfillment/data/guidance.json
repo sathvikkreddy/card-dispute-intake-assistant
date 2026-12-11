@@ -1,0 +1,14 @@
+[
+  {
+    "id": "GUIDE-REFUND",
+    "reason": "refund_not_received",
+    "title": "Refund timelines",
+    "text": "Merchants usually issue a refund within 5 to 7 working days of accepting a return or cancellation. The card network can take up to 10 more working days to post it to your statement. If the date the merchant promised has passed, you can dispute the charge. Keep the return receipt or the merchant's refund confirmation."
+  },
+  {
+    "id": "GUIDE-DELIVERY",
+    "reason": "goods_not_received",
+    "title": "Goods or services not received",
+    "text": "Check the order tracking page and contact the merchant first. Allow 2 working days past the expected delivery date for courier delays. If the goods or service still have not arrived, you can dispute the charge. Keep the order confirmation and any messages with the merchant."
+  }
+]
