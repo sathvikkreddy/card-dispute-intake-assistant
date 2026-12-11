@@ -1,0 +1,8 @@
+[
+  {"id": "TXN40001", "customer_id": "CUST001", "merchant": "Urban Threads", "item": "Denim jacket, returned to store", "amount": "2499.00", "currency": "INR", "date": "2026-11-10"},
+  {"id": "TXN40002", "customer_id": "CUST001", "merchant": "Gadget Bay", "item": "Wireless headphones, home delivery", "amount": "3999.00", "currency": "INR", "date": "2026-11-15"},
+  {"id": "TXN40003", "customer_id": "CUST001", "merchant": "Urban Threads", "item": "Linen shirt, home delivery", "amount": "1299.00", "currency": "INR", "date": "2026-11-18"},
+  {"id": "TXN40004", "customer_id": "CUST001", "merchant": "FitLife Studio", "item": "Yoga class pack, cancelled by studio", "amount": "1800.00", "currency": "INR", "date": "2026-11-22"},
+  {"id": "TXN50001", "customer_id": "CUST002", "merchant": "SkyHop Airlines", "item": "Flight ticket, cancelled by airline", "amount": "5400.00", "currency": "INR", "date": "2026-11-05"},
+  {"id": "TXN50002", "customer_id": "CUST002", "merchant": "Book Nook", "item": "Hardcover box set, home delivery", "amount": "799.00", "currency": "INR", "date": "2026-11-20"}
+]
