@@ -1,0 +1,15 @@
+test_cancellation_leaves_no_saved_case (test_duplicate_flow.TestDuplicateChargeFlow.test_cancellation_leaves_no_saved_case)
+Cancelling mid-flow transitions to cancelled and persists nothing. ... ok
+test_correction_and_idempotent_confirmation (test_duplicate_flow.TestDuplicateChargeFlow.test_correction_and_idempotent_confirmation)
+Correction at draft review updates disputed charge; repeat confirmation returns same case_id. ... ok
+test_customer_isolation (test_duplicate_flow.TestDuplicateChargeFlow.test_customer_isolation)
+CUST001 cannot select CUST002's transactions. ... ok
+test_e2_selecting_same_charge_twice_rejected_and_retains_first (test_duplicate_flow.TestDuplicateChargeFlow.test_e2_selecting_same_charge_twice_rejected_and_retains_first)
+E2: Selecting the same charge twice prompts for a different second charge and saves no case. ... ok
+test_s2_happy_path_duplicate_cafe_charge (test_duplicate_flow.TestDuplicateChargeFlow.test_s2_happy_path_duplicate_cafe_charge)
+S2: Start with 'The café charged me twice.', select two distinct records, confirm, and verify roles. ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.027s
+
+OK

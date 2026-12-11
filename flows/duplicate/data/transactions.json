@@ -1,0 +1,79 @@
+[
+  {
+    "transaction_id": "TXN2001",
+    "customer_id": "CUST001",
+    "merchant": "Blue Tokai Cafe",
+    "category": "cafe",
+    "amount": 450,
+    "currency": "INR",
+    "transaction_date": "2026-12-05",
+    "time": "09:14",
+    "status": "POSTED"
+  },
+  {
+    "transaction_id": "TXN2002",
+    "customer_id": "CUST001",
+    "merchant": "Blue Tokai Cafe",
+    "category": "cafe",
+    "amount": 450,
+    "currency": "INR",
+    "transaction_date": "2026-12-05",
+    "time": "09:15",
+    "status": "POSTED"
+  },
+  {
+    "transaction_id": "TXN2003",
+    "customer_id": "CUST001",
+    "merchant": "Blue Tokai Cafe",
+    "category": "cafe",
+    "amount": 450,
+    "currency": "INR",
+    "transaction_date": "2026-12-02",
+    "time": "17:40",
+    "status": "POSTED"
+  },
+  {
+    "transaction_id": "TXN2004",
+    "customer_id": "CUST001",
+    "merchant": "Metro Mart",
+    "category": "grocery",
+    "amount": 1200,
+    "currency": "INR",
+    "transaction_date": "2026-12-04",
+    "time": "19:10",
+    "status": "POSTED"
+  },
+  {
+    "transaction_id": "TXN2005",
+    "customer_id": "CUST002",
+    "merchant": "Third Wave Coffee",
+    "category": "cafe",
+    "amount": 620,
+    "currency": "INR",
+    "transaction_date": "2026-12-06",
+    "time": "11:05",
+    "status": "POSTED"
+  },
+  {
+    "transaction_id": "TXN2006",
+    "customer_id": "CUST002",
+    "merchant": "Third Wave Coffee",
+    "category": "cafe",
+    "amount": 620,
+    "currency": "INR",
+    "transaction_date": "2026-12-06",
+    "time": "11:06",
+    "status": "POSTED"
+  },
+  {
+    "transaction_id": "TXN2007",
+    "customer_id": "CUST002",
+    "merchant": "Third Wave Coffee",
+    "category": "cafe",
+    "amount": 620,
+    "currency": "INR",
+    "transaction_date": "2026-12-01",
+    "time": "16:20",
+    "status": "POSTED"
+  }
+]
