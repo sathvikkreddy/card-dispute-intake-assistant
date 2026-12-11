@@ -71,8 +71,8 @@ Each member builds one complete dispute conversation, from the first message to 
 - [x] **S5** — Start with “My refund never arrived.” Ask for guidance midway, then supply the date. Verify that the final case retains the original purchase and refund reason.
 - [x] **S6** — Start with “My order never arrived.” Verify that the assistant asks for the delivery date, retrieves delivery guidance, and saves the correct reason.
 - [x] Record [transcripts](flows/fulfillment/evidence/transcript.md), [expected and actual test results](flows/fulfillment/evidence/test-results.md), and the [individual handoff](flows/fulfillment/evidence/handoff.md).
-- [ ] Run the demo and tests in BITS Prayogshala and capture the run.
-- [ ] Open the feature PR with the evidence path and tested commit.
+- [x] Run the demo and tests in BITS Prayogshala and capture the run.
+- [x] Open the feature PR with the evidence path and tested commit.
 
 ## Integration contract
 
